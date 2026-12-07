@@ -1,0 +1,106 @@
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport"content="width=device-width"
+    <title>john doe - frontend developer</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="content">
+    <header class="header-card">
+<h1>john doe</h1>
+<P class="subtitle">frontend developer</P>
+<nav class="nav-links"
+<a href="#about">about</a>
+<a href="#skills">skills</a>
+<a href="#experience">experience</a>
+<a href="#contact">contact</a>
+    </nav>
+    </header>
+    <main>
+        <section id="about" class="card about -section"
+        <h2>about me</h2>
+        <div class="about content"
+        <img
+        src="c:\Users\HP\OneDrive\سطح المكتب\image\1791128538158-81f9fa83cf014868.jpg"
+        alt="john doe profile picture"
+        class="profile-img"
+        />
+        <div class="about-text">
+            <p>hello iam john doe a passionate frontend developer who loves building websites /p>
+        <p>i enjoy creating simple and user friendly interfaces using modern web technlologies</p>
+        href="https://github.com"
+        target="_blank"
+        >
+        visit my giyhub
+            </a>
+            </div>     
+        </div>
+    </section>
+    <!--my skills section-->
+    <section id="skills"class="card skills-section"
+    <h2>my skills</h2>
+    <p class="section-intro">these are some of technlologies i use in my project:</p>
+    <div class>"<skills-grid>
+    <div class>"<skills-card>
+        <h3>css3</h3>
+        <p>creating beautiful and responsive design</p>
+    </div>
+    <div class>"<skills-card>
+        <h3>javascript</h3>
+        <p>adding interaction and functionality</p>
+    </div>
+    <div class>"<skills-card>
+        <h3>react</h3>
+        <p>building modern user interfaces</p>
+    </div>
+    </section>
+<section id ="experience"class="card experience-section section">
+    <h2>experience</h2>
+    <div>experience-list</div>
+    <img
+    src="c:\Users\HP\OneDrive\سطح المكتب\image\1791128538756-2c6ee630afe1d50f.png"
+    alt="techcorp solutions logo"
+    class="exp-icon"
+     />
+<div class>"exp-details</div>
+<h3>senior frontend developer</h3>
+<p class="company">techcorp solutions</p>
+<p class="duration"2023-present></p>
+<p class="description"></p>
+<p>developed modern web application and worked with a team of developers to create sclable web solutions</p>
+</div>
+<a class="experience-card">
+<img
+src="c:\Users\HP\OneDrive\سطح المكتب\image\1791128538409-a19775b7c342b002.png"
+alt="digital agency pro logo"
+class="exp-icon"
+/>
+<div class="exp-details">
+<h3>front end developer</h3>
+<p class="company">digital agency pro</p>
+<p class="duration">2021-2023</p>
+<p class="description">built websites from designs and focused on creatine clean and user-friendly interfaces</p>
+</div>
+</a>
+<section id="contact" class="card contact-section">
+<h2>contact me</h2>
+<p>feel free to contact me through any of the following links:</p>
+<div class="contact-links">
+<a href="https://linkdin.com"
+target="_blank"
+>
+linkdin
+</a>
+<a 
+href="https://github.com"
+target="_blank"
+>
+github
+    </a>
+    </div>
+</section>
+</div>
+</a>
+    </main>
+</div>
+</body>

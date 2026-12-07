@@ -1,0 +1,137 @@
+body{
+    margin: 0;
+    padding: 2%;
+    background-color: whitesmoke;
+    front-family:arial
+}
+container{
+    width: 85%;
+    margin: auto;
+}
+header{
+    width: 94%;
+    background-color: steelblue;
+    color:white;}
+text-align:center;
+padding:3%;
+border: radius 10px;
+margin-bottom:2%;
+}
+header h1{
+    margin: 0 0 2% 0;
+    color: aliceblue;
+}
+header p{
+    margin: 0 0 2% 0;
+    color:aliceblue;
+}
+nav a{
+    display: inline-block;
+    background-color: navy;
+    color:white;
+    text-decoration: none;
+    padding: 1% 2%;
+    margin: 0.5;
+    border-radius: 20px;
+}
+box{
+    width: 94%;
+    background-color: white;
+    padding: 3%;
+    border-radius: 10px;
+    margin-bottom: 2%;
+}
+box h2{
+    color: steelblue;
+    margin-top: 0;
+}
+about-row img{
+    display: inline-block;
+    vertical-align: middle;
+    width: 18%;
+    border-radius:50%;
+    margin-right:3%;
+}
+about-text{
+    display: inline-block;
+    vertical-align: middle;
+    width: 76%;
+}
+about-text span{
+color: royalblue;
+font-weight: bold;
+}
+btn{
+    display: inline-block;
+    background-color: royalblue;
+    color: white;
+    text-decoration: none;
+    padding: 1.5% 3%;
+    border-radius: 6px;
+    margin-top: 1%;
+}
+intro{
+    color: dimgray;
+}
+skills-row{
+    width: 100%;
+    margin-top: 2%;
+}
+skill-item{
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    background-color: aliceblue;
+    padding: 1.5%;
+    margin-right: 1.2%;
+    border-radius: 8px;
+}
+skill-item h3{
+    color: royalblue;
+    margin-top: 0;
+}
+exp-item{
+    width: 96%;
+    background-color: aliceblue;
+    border: 1px solid lightgray;
+    padding: 2%;
+    border-radius: 8px;
+    margin-bottom: 2%;
+}
+exp-details{
+    display: inline-block;
+    vertical-align: top;
+    width: 86%;
+}
+exp-details h3{
+    margin: 0;
+}
+company{
+    color: royalblue;
+    font-weight: bold;
+    margin: 0.5% 0;
+}
+date{
+    color: gray;
+    margin: 0 0 1% 0;
+}
+contact{
+    width: 94%;
+    background-color: steelblue;
+    color: white;
+    padding: 3%;
+    border-radius: 10px;
+    margin-bottom: 2%;
+}
+contact p{
+color: aliceblue;
+}
+contact-links a{
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    text-decoration: none;
+    padding: 1%2%;
+    margin-right: 1%;
+    border-radius: 1%;
+}
